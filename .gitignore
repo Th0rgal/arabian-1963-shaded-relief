@@ -1,0 +1,13 @@
+# Input data
+nla.obj-2458846831-1.jpg
+Copyright Information.pdf
+tiles/
+dem_terrarium_z*.npy
+dem_terrarium_z*.png
+
+# Big intermediates
+out/
+data/
+*.tif
+*.tiff
+.preview
